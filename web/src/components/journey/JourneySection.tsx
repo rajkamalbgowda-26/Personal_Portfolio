@@ -21,35 +21,35 @@ const CAREER_MILESTONES: JourneyMilestone[] = [
   {
     period: "AUG 2022 - PRESENT",
     isCurrent: true,
-    role: "AI Manager & Practice Lead",
+    role: "Lead Full-Stack AI Engineer",
     company: "C5i (Course5 Intelligence)",
     location: "Bengaluru",
     logo: "/assets/logos/c5i-logo.svg",
     logoAlt: "C5i Course5 Intelligence Logo",
     description:
-      "Lead cross-functional AI squads designing and deploying cloud-native Generative AI, multi-agent systems, and large-scale data intelligence platforms for Fortune 500 clients (Microsoft, LinkedIn, Lenovo, Amazon, Mars, GSK, BMS-Heme, Amgen, Organon, and Dubai Islamic Bank). Architected and delivered 15+ flagship products—including VoC (Multi-Agent RAG, Databricks & Cowork MCP Plugin), Nexora, Data to Deck, Retailer AI Maturity, Beacon, Lenovo 4P Compass, Bio Conferix, Synthetic Virtual Persona, BrandTrax, BrandTrust, POCA, Chat with Pi, TxtSense, Scrapy, and Azure PII Detection—owning delivery from discovery and architecture to client cloud migration and SSO.",
+      "Architect and build end-to-end enterprise applications from scratch to production—spanning Generative AI, multi-agent systems (MCP Servers & Cowork Copilot Plugins), Azure Databricks (PySpark & Delta Lake) data engineering pipelines, web-scraping/AEO platforms, and full-stack portals (FastAPI, React, Next.js) for Fortune 500 clients (Microsoft, LinkedIn, Lenovo, Amazon, Mars, GSK, BMS-Heme, Amgen, Organon, and Dubai Islamic Bank). Delivered 15+ production products—owning application architecture, development, client cloud migration, and Microsoft Entra ID SSO.",
     tags: [
-      "15+ Flagship AI Products Shipped",
-      "Multi-Agent RAG, MCP & Copilot Plugins",
-      "Azure Databricks, Blob & OpenAI",
-      "Playwright / Scrapy & AEO Intelligence",
-      "12+ Engineers Mentored & Led",
+      "15+ Enterprise AI & Data Products",
+      "GenAI, Multi-Agent RAG & MCP Plugins",
+      "Azure Databricks (PySpark & Delta Lake)",
+      "Full-Stack (FastAPI, React & Next.js)",
+      "End-to-End Application Architecture",
     ],
   },
   {
     period: "MAR 2020 - AUG 2022",
-    role: "Full-Stack Python Engineer & AI Lead",
+    role: "Full-Stack AI Developer",
     company: "Modefin",
     location: "Bengaluru",
     logo: "/assets/logos/modefin-logo.svg",
     logoAlt: "Modefin Logo",
     description:
-      "Built digital banking products on Modefin’s omnichannel platform for banks across 20+ countries. Developed Python backends with FastAPI and conversational banking chatbots using Rasa NLU and Dialogflow, integrated with core banking APIs and real-time WebSockets. Designed and shipped computer-vision onboarding for banks, including OCR on identity documents, face match, and video-based KYC. Led the AI workstream, owning features from development through deployment.",
+      "Built and deployed end-to-end digital banking applications across 20+ countries. Engineered Python backends with FastAPI and Django, real-time WebSocket services, Core Banking REST API integrations, digital KYC onboarding workflows, and 24/7 omnichannel conversational banking chatbots, owning features from scratch through production deployment.",
     tags: [
-      "Full-Stack & AI Engineering",
-      "Banking Chatbots (FastAPI & Rasa)",
-      "Digital KYC & Video Verification",
-      "Biometric Face Match & OCR",
+      "End-to-End Full-Stack Development",
+      "Python, FastAPI, Django & PostgreSQL",
+      "Conversational AI Banking Assistants",
+      "Digital KYC & Core Banking APIs",
     ],
   },
 ];
@@ -118,7 +118,7 @@ export function JourneySection() {
                 </span>
               </h2>
               <p className="font-body text-xs text-graphite-600 max-w-2xl">
-                From full-stack digital banking &amp; conversational AI at Modefin, to Generative AI platforms as AI Manager at C5i.
+                From Full-Stack AI Developer at Modefin to Lead Full-Stack AI Engineer at C5i.
               </p>
             </div>
           </div>

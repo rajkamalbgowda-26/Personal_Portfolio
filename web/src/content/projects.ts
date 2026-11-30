@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Replaced paper-heavy branch onboarding with a self-led and agent-assisted digital flow at Modefin—using document OCR, liveness detection, biometric facial matching, and Video KYC to verify customer identity in minutes.",
-    role: "Full-Stack Python Engineer & AI Lead at Modefin · OCR, Face Match, Liveness & Onboarding Backend",
+    role: "Full-Stack AI Developer at Modefin · OCR, Video Verification & Onboarding Backend",
     problem:
       "Customer onboarding previously required up to 5 business days of manual document handling, physical verification, and in-person branch visits. Manual KYC was slow, expensive, and difficult to scale to remote banking customers.",
     solution:
@@ -214,7 +214,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built an omnichannel conversational banking AI assistant at Modefin that resolves customer FAQs, executes authenticated account inquiries via core banking APIs, and supports seamless human-agent handoff 24/7 across web, mobile, and messaging channels.",
-    role: "Full-Stack Python & Conversational AI Engineer at Modefin · NLU, Dialog Management & Banking APIs",
+    role: "Full-Stack AI Developer at Modefin · NLU, Dialog Management & Banking APIs",
     problem:
       "Retail banking customers faced long call-center wait times for routine account inquiries, card/branch requests, and product FAQs, with zero live support outside standard banking hours.",
     solution:
@@ -379,7 +379,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Delivered at C5i for Microsoft: processed Azure CSAT and Azure Cloud Native customer verbatims by detecting and masking sensitive PII, extracting Theme, Subtheme, Sentiment, and Emotion, and delivering automated weekly PowerPoint insight dashboards tracking top pain points and complaint trends.",
-    role: "AI & NLP Engineer at C5i · End-to-End Pipeline & Automated Reporting Ownership",
+    role: "Lead Full-Stack AI Engineer at C5i · End-to-End Pipeline & Automated Reporting Ownership",
     problem:
       "Microsoft Azure CSAT and Azure Cloud Native feedback streams contained thousands of raw customer verbatims, complaints, and support comments carrying sensitive Personally Identifiable Information (PII). Manually scrubbing PII, classifying verbatims into themes and subthemes, evaluating customer sentiment and emotion, and assembling weekly executive PowerPoint reports was time-consuming and delayed visibility into emerging cloud product pain points.",
     solution:
@@ -552,7 +552,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Replaced fragmented manual retailer tracking with a centralized assessment and analytics platform for Microsoft, evaluating global retail partners across 4 capability pillars and 12 strategic categories in a single unified view.",
-    role: "Full-Stack Python & AI Engineer at C5i · Assessment Engine & Unified Analytics",
+    role: "Lead Full-Stack AI Engineer at C5i · Assessment Engine & Unified Analytics",
     problem:
       "Tracking and comparing retail partner capabilities across regions and subsidiaries was previously handled manually through scattered spreadsheets and disconnected reviews. Leadership lacked a single consolidated view to benchmark retailers across digital marketing, e-commerce execution, omnichannel fulfillment, and in-store innovation over multiple fiscal years.",
     solution:
@@ -706,7 +706,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Delivered at C5i for Microsoft: a Generative AI conversational insights assistant built over completed retailer capability assessments, allowing stakeholders to ask natural-language questions and receive instant, data-backed answers on partner maturity, gaps, and multi-year trends.",
-    role: "AI & Generative AI Engineer at C5i · Conversational Analytics & Agentic Retrieval",
+    role: "Lead Full-Stack AI Engineer at C5i · Conversational Analytics & Agentic Retrieval",
     problem:
       "After all retail partner capability assessments were completed across regions, subsidiaries, and fiscal years, stakeholders still had to manually filter large datasets or request custom analyst cuts whenever they had specific questions about retailer scores, pillar gaps, or enablement priorities.",
     solution:
@@ -861,7 +861,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Delivered at C5i: a self-serve LLM and NLP platform where users upload large Excel datasets, select target columns, and run built-in AI models (Theme/Subtheme/Sub-subtheme extraction, PII detection, Gibberish filtering, Sentiment & Emotion) or custom user prompts—exporting enriched tables for Power BI, Tableau, and research teams alongside automated downloadable reports.",
-    role: "AI & NLP Engineer at C5i · Multi-Model Text Pipeline & Custom Prompt Engine",
+    role: "Lead Full-Stack AI Engineer at C5i · Multi-Model Text Pipeline & Custom Prompt Engine",
     problem:
       "Research and BI teams spent days manually reading, cleaning, and categorizing tens of thousands of free-text rows in large Excel files before feeding data into Power BI or Tableau dashboards. Analysts lacked a unified self-serve platform to apply NLP/LLM pipelines or custom prompts directly on spreadsheet columns without writing code.",
     solution:
@@ -1026,7 +1026,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built and maintained a multi-source web, retailer, social media, and API scraping & NLP analysis platform at C5i—extracting product reviews, descriptions, and comments from global e-commerce sites, YouTube, Facebook, Instagram, and Reddit, enriching them with themes, sentiment, and custom categories, and delivering BI-ready datasets for clients including Amazon, Microsoft, Lenovo, and LinkedIn.",
-    role: "Python Data & AI Engineer at C5i · Scraper Architecture, NLP Models & Multi-Team Delivery",
+    role: "Lead Full-Stack AI Engineer at C5i · Scraper Architecture, NLP Models & Multi-Team Delivery",
     problem:
       "Multiple analytics and BI teams serving global enterprise clients (Amazon, Microsoft, Lenovo, LinkedIn) needed continuous, high-volume product reviews, product descriptions, social media comments, and community discussions across dozens of retailer websites and social platforms. Manual collection or fragmented scripts could not scale with frequent requests to onboard new websites, handle dynamic DOM/API changes, and apply custom NLP categorization before dashboard creation.",
     solution:
@@ -1181,7 +1181,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Delivered BrandTrax for Dubai Islamic Bank: an AI brand-tracking and competitive intelligence product that ingests multi-platform social and web data via Brandwatch APIs across Dubai banks, extracts Themes, Subthemes, Sentiment, and Emotion, computes a composite Brand Tracking Health Score, powers competitive analysis dashboards, and triggers automated email alerts when rival banks launch new initiatives.",
-    role: "AI & Data Engineer at C5i · Brandwatch API Pipelines, NLP Scoring & Automated Alerting",
+    role: "Lead Full-Stack AI Engineer at C5i · Brandwatch API Pipelines, NLP Scoring & Automated Alerting",
     problem:
       "Dubai Islamic Bank needed continuous, real-time visibility into how customers perceived their brand versus rival banks across Dubai, as well as immediate awareness whenever competitors launched new banking products, campaigns, or digital features. Manually monitoring social platforms and competitor web announcements was slow and left leadership reactive to market shifts.",
     solution:
@@ -1346,7 +1346,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Delivered BrandTrust for LinkedIn at C5i: a live data-engineering and NLP platform that ingests keyword-targeted Brandwatch social data, extracts themes and sentiment, categorizes conversations into 4 core trust pillars—Loyalty, Benevolence, Integrity, and Competence—and computes a composite Brand Trust Score benchmarking market trust across peer platforms.",
-    role: "AI & Data Engineer at C5i · Live Brandwatch Data Pipeline, 4-Pillar NLP & Trust Scoring",
+    role: "Lead Full-Stack AI Engineer at C5i · Live Brandwatch Data Pipeline, 4-Pillar NLP & Trust Scoring",
     problem:
       "Understanding how much users and enterprise advertisers genuinely trust a brand requires more than raw mention counts or basic positive/negative sentiment. LinkedIn needed a live, automated way to quantify market trust across specific trust dimensions (Loyalty, Benevolence, Integrity, Competence) and benchmark its Brand Trust Score against peer digital and GenAI platforms.",
     solution:
@@ -1501,7 +1501,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built Bio Conferix at C5i for global biopharma leaders (GSK, BMS-Heme, Amgen, Organon): an Agentic AI platform integrated with live medical conference web-scraping tools across AAD, AACR, ASRS, ASCO, EHA, and more—extracting NCT clinical trial IDs, new drug names, disease indications, biomarkers, mechanisms of action, trial phases, and sponsor companies, and delivering filtered insights, dashboards, and automated PowerPoint planners directly through agentic chat.",
-    role: "AI & Agentic Systems Engineer at C5i · Autonomous Congress Scrapers, Biomedical NER & Agentic PPT Delivery",
+    role: "Lead Full-Stack AI Engineer at C5i · Autonomous Congress Scrapers, Biomedical NER & Agentic PPT Delivery",
     problem:
       "Pharmaceutical Medical Affairs and Competitive Intelligence teams at GSK, BMS, Amgen, and Organon previously built separate, manual Conference Planners for major medical congresses (AAD, AACR, ASRS, ASCO, EHA). Manually scraping thousands of conference sessions and abstracts, identifying clinical trials, tracking which competitor companies were testing novel drugs for emerging disease indications, and formatting custom PowerPoint planners for each congress was slow, repetitive, and difficult to keep updated as live schedules changed.",
     solution:
@@ -1656,7 +1656,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Delivered for Mars brand, insights, and R&D teams at C5i: an AI-driven consumer hypothesis and simulation platform featuring a first-party grounded Persona Studio, multi-mode Persona Chat (1-on-1, Focus Group, and AI Moderator with packaging/image stimulus evaluation), a Hybrid Statistical + LLM Synthetic Survey Data Generator, 4-stage Validation & Calibration checks, and an Insights & Driver Analysis dashboard.",
-    role: "AI & Generative Systems Engineer at C5i · Persona Studio, Multi-Agent Focus Groups & Statistical Calibration",
+    role: "Lead Full-Stack AI Engineer at C5i · Persona Studio, Multi-Agent Focus Groups & Calibration",
     problem:
       "Early-stage consumer concept testing, packaging evaluation, and survey research across Mars business units (such as Petcare and Confectionery) required weeks of recruitment and fieldwork before brand and R&D teams could test an initial hypothesis. Teams needed a governed, fast way to simulate target consumer segments grounded in first-party Mars research while continuously calibrating synthetic responses against real consumer studies.",
     solution:
@@ -1698,17 +1698,17 @@ export const PROJECTS: Project[] = [
           "Validates every synthetic dataset across Fidelity, Utility, Privacy Distance, and Benchmark Calibration before insights are used.",
         howItWorks:
           "Compares marginal/joint distributions against reference data (Fidelity), tests holdout performance (Utility), verifies nearest-neighbor distance so no synthetic row sits too close to a real individual (Privacy), and benchmarks synthetic vs. known real Mars study outcomes over time (Calibration).",
-        stack: ["scikit-learn", "statsmodels", "SciPy", "Calibration Harness"],
+        stack: ["Pandas", "Python Validation Rules", "Calibration Harness", "PostgreSQL"],
         whyThisApproach:
           "Continuous calibration against real Mars studies proves where synthetic personas accurately predict real consumer behavior and where findings are directional only.",
       },
       {
-        name: "Insights, regression driver analysis & built-in synthetic governance",
+        name: "Insights, driver analysis & built-in synthetic governance",
         whatItDoes:
           "Transforms synthetic surveys and chat transcripts into concept rankings, purchase-intent driver analysis, topic/sentiment clusters, and side-by-side Real-vs-Synthetic overlays.",
         howItWorks:
-          "Runs regression driver models and NLP theme clustering to draft chart-backed insight reports, stamping every screen, transcript, and export with mandatory synthetic labels, sample sizes, calibration scores, and immutable audit logs.",
-        stack: ["Driver Analysis (statsmodels)", "NLP Topic & Sentiment", "Audit Logging", "React / TypeScript"],
+          "Runs driver analysis and LLM theme clustering to draft chart-backed insight reports, stamping every screen, transcript, and export with mandatory synthetic labels, sample sizes, calibration scores, and immutable audit logs.",
+        stack: ["Python Analytics (pandas)", "LLM Topic & Sentiment", "Audit Logging", "React / TypeScript"],
         whyThisApproach:
           "Clear synthetic labeling, confidence indicators, and side-by-side real data overlays ensure synthetic output acts as a disciplined hypothesis generator rather than an unverified substitute for real consumers.",
       },
@@ -1796,7 +1796,7 @@ export const PROJECTS: Project[] = [
       "FastAPI",
       "Claude / Multimodal LLMs",
       "Vector Store & RAG",
-      "Pandas / SciPy / statsmodels / scikit-learn",
+      "Pandas & Python Data Validation",
       "PostgreSQL",
       "React & TypeScript",
     ],
@@ -1821,7 +1821,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Replaced fragmented email-based inventory tracking with a unified web command center for Lenovo: integrating live SKU/MTM stock and in-transit shipments across US & Canada DCs, scoring product families across 5 risk dimensions, generating 'Why This Matters' AI insights (Situation, So What, Next Best Actions), and orchestrating multi-role replenishment approvals in one portal.",
-    role: "AI & Full-Stack Engineer at C5i · 5-Dimension Risk Engine, AI Narrative Insights & Action Hub Workflow",
+    role: "Lead Full-Stack AI Engineer at C5i · 5-Dimension Risk Engine, AI Narrative Insights & Action Hub Workflow",
     problem:
       "Managing inventory health, safety stock breaches, aged stock exposure (>90 days), Air vs. Ocean replenishment shipments, and promotional demand spikes across hundreds of Lenovo SKUs (MTMs) and product sub-families (Consumer Web & Think Web) was previously handled through scattered spreadsheets and long email chains between Planners, Category Managers, 4P Leads, and Finance.",
     solution:
@@ -1986,7 +1986,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built at C5i for Microsoft: a multi-agent conversational intelligence layer over millions of rows of biweekly Databricks-ingested customer data—spanning online retailer reviews, offline in-store feedback, HML/HMC guided-selling telemetry, internal WOTS data, and scraped macroeconomic indicators—extracting Themes, Subthemes, Sentiment, Emotion, Churn Risk, and Purchase Stage, and exposed via SSO web portal, MCP Server, and a Microsoft Cowork Copilot Plugin.",
-    role: "AI & Agentic Systems Engineer at C5i · Databricks LLM Pipeline, Multi-Agent RAG, MCP Server & Cowork Plugin",
+    role: "Lead Full-Stack AI Engineer at C5i · Databricks LLM Pipeline, Multi-Agent RAG, MCP Server & Cowork Plugin",
     problem:
       "Microsoft received millions of rows of fragmented customer and market signals across online retailer reviews, physical store feedback, HML/HMC interactions, internal WOTS streams, and external macroeconomic shifts. Stakeholders needed an intelligent, self-serve way to query millions of biweekly-updated rows, correlate customer sentiment with macroeconomic context, and consume formatted insights directly inside their Microsoft environment and Cowork Copilot.",
     solution:
@@ -2141,7 +2141,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built an enterprise document hub and agentic RAG platform for Microsoft teams managing hundreds of PowerPoint decks (PPTX) and PDFs in Azure Blob Storage—enabling conversational search, cross-document relationship discovery, slide-level source citations, and instant file downloads.",
-    role: "AI & Backend Engineer at C5i · Azure Blob Ingestion, Multi-Deck RAG Pipeline & Source Citation Engine",
+    role: "Lead Full-Stack AI Engineer at C5i · Azure Blob Ingestion, Multi-Deck RAG Pipeline & Source Citation Engine",
     problem:
       "Microsoft strategy, insights, and operations teams continuously receive hundreds of multi-slide PowerPoint presentations (PPT/PPTX), PDFs, and research reports across workstreams. Manually organizing these files, searching for specific metrics or strategic takeaways buried inside slide decks, and understanding how findings in one presentation connect to another was slow, fragmented, and error-prone.",
     solution:
@@ -2296,7 +2296,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Eradicated repetitive weekly, biweekly, and monthly PowerPoint creation across C5i by building a multi-agent platform that ingests Previous Wave Excel data, the Previously Delivered PPTX, and New Wave Excel data—reverse-engineering slide logic, validating metrics, clarifying ambiguities live with users, and persisting wave memory so future waves generate automatically.",
-    role: "AI & Multi-Agent Systems Engineer at C5i · Blueprint Reverse-Engineering, Validation & Persistent Wave Memory",
+    role: "Lead Full-Stack AI Engineer at C5i · Blueprint Reverse-Engineering, Validation & Persistent Wave Memory",
     problem:
       "Analytics and client delivery teams across the organization had to produce and deliver complex PowerPoint presentations (PPTX) from large Excel datasets on a recurring weekly, biweekly, or monthly cadence ('waves'). Even though the prior wave's Excel file and completed PPTX already existed, every new wave of Excel data required analysts to manually recalculate KPIs, rebuild charts and tables, and rewrite slide takeaways from scratch—consuming hundreds of hours in repetitive rework.",
     solution:
@@ -2451,7 +2451,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built an automated retail AI readiness and Answer Engine Optimization (AEO) assessment platform for Microsoft across global retailers (Best Buy, Amazon, Currys, Yodobashi Camera, JB Hi-Fi, Ingram Micro) and product lines (Surface, Copilot+ PCs, Windows 11, Microsoft 365)—evaluating 191 questions across 4 dimensions (D1–D4) and 5 sequential maturity levels (L1–L5: Crawl, Walk, Run) via automated scraping, assistant probing, and evidence registers.",
-    role: "AI & Data Systems Engineer at C5i · Automated Site/AEO Scraping Probes, D1–D4 Level-Gate Scoring & Evidence Register",
+    role: "Lead Full-Stack AI Engineer at C5i · Automated Site/AEO Scraping Probes, D1–D4 Level-Gate Scoring & Evidence Register",
     problem:
       "As shoppers increasingly rely on AI answer engines and conversational shopping assistants to discover and purchase PCs and software, Microsoft needed a rigorous, objective way to measure whether global retail partners (Best Buy, Amazon, Currys, Yodobashi, JB Hi-Fi, Ingram Micro) are truly 'AI-ready' across Surface, Copilot+ PCs, Windows 11, and Microsoft 365. Without automated technical checks across hundreds of product pages, sitemaps, schemas, and on-site assistants, account teams could not pinpoint where a retailer's AI readiness stopped or prioritize which gaps to fix to drive higher AI-led conversion.",
     solution:
@@ -2606,7 +2606,7 @@ export const PROJECTS: Project[] = [
     year: null,
     summary:
       "Built an automated digital-shelf auditing and weekly HTML scorecard email engine for Microsoft's global retail partners across Surface and Microsoft 365 portfolios—scraping every SKU for product descriptions, AI/Copilot feature bullets, PDP videos, image galleries, minimum review counts, feature comparison tables, and cart attach UX, then delivering personalized weekly action plans that quantify exact score recovery potential per SKU.",
-    role: "AI & Data Automation Engineer at C5i · Multi-Retailer SKU Scraping, Recovery Impact Scoring & Automated Weekly Email Engine",
+    role: "Lead Full-Stack AI Engineer at C5i · Multi-Retailer SKU Scraping, Recovery Impact Scoring & Automated Weekly Email Engine",
     problem:
       "During the online product discovery, learning, and purchase phases, missing digital-shelf elements—such as absent AI/Copilot+ feature bullets, missing product videos or photo galleries, incomplete PDP specifications, low review counts, or broken M365 and accessory cross-sell popups in the cart—directly hurt customer comprehension and conversion across Microsoft retail partners. Tracking hundreds of Surface and M365 SKUs across global retailer webstores and communicating weekly SKU-level fixes manually was unscalable.",
     solution:

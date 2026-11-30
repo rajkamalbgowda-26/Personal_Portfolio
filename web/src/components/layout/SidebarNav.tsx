@@ -137,7 +137,7 @@ export function SidebarNav({ activeStation, setActiveStation }: { activeStation:
               Rajkamal B Gowda
             </span>
             <span className="font-mono text-[9.5px] uppercase tracking-wider text-graphite-500">
-              AI Application Architect
+              Forward Deployed Engineer
             </span>
           </div>
         </Link>

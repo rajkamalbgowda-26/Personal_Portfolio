@@ -23,39 +23,15 @@ export interface Certification {
 const CERTIFICATIONS: Certification[] = [
   {
     id: "udemy-genai-langchain",
-    title: "Complete Generative AI Course With Langchain and Huggingface",
+    title: "Complete Generative AI Course With LangChain",
     platform: "Done from Udemy",
     bgImage: "/assets/certifications/atelier-bg-1.png",
   },
   {
-    id: "udemy-ds-ml-dl-nlp",
-    title: "Complete Data Science, Machine Learning, DL, NLP Bootcamp",
-    platform: "Done from Udemy",
-    bgImage: "/assets/certifications/atelier-bg-2.png",
-  },
-  {
-    id: "udemy-seq2seq-chatgpt",
-    title: "Deep Learning and NLP: Seq2Seq Model Theory + ChatGPT Prizes",
-    platform: "Done from Udemy",
-    bgImage: "/assets/certifications/atelier-bg-3.png",
-  },
-  {
     id: "udemy-ai-engineer-core",
-    title: "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents",
+    title: "AI Engineer Core Track: LLM Engineering, RAG & Multi-Agent Systems",
     platform: "Done from Udemy",
     bgImage: "/assets/certifications/atelier-bg-4.png",
-  },
-  {
-    id: "udemy-master-sql",
-    title: "Master SQL For Data Science",
-    platform: "Done from Udemy",
-    bgImage: "/assets/generated/art-architecture.png",
-  },
-  {
-    id: "udemy-complete-python",
-    title: "Learn Complete Python In Simple Way",
-    platform: "Done from Udemy",
-    bgImage: "/assets/generated/art-capabilities.png",
   },
   {
     id: "udemy-ai-103-azure",
@@ -64,16 +40,22 @@ const CERTIFICATIONS: Certification[] = [
     bgImage: "/assets/generated/bg-atelier.png",
   },
   {
-    id: "udemy-data-science-az",
-    title: "Data Science A-Z: Hands-On Exercises & ChatGPT Prize",
-    platform: "Done from Udemy",
-    bgImage: "/assets/generated/art-agentic.png",
-  },
-  {
     id: "udemy-python-cli-langchain",
-    title: "Python CLI Chat Using Langchain",
+    title: "Python CLI Chat & Agent Workflows Using LangChain",
     platform: "Done from Udemy",
     bgImage: "/assets/generated/art-journey.png",
+  },
+  {
+    id: "udemy-master-sql",
+    title: "Master SQL For Data Engineering & Analytics",
+    platform: "Done from Udemy",
+    bgImage: "/assets/generated/art-architecture.png",
+  },
+  {
+    id: "udemy-complete-python",
+    title: "Learn Complete Python In Simple Way",
+    platform: "Done from Udemy",
+    bgImage: "/assets/generated/art-capabilities.png",
   },
   {
     id: "udemy-django-master",
@@ -94,12 +76,6 @@ const CERTIFICATIONS: Certification[] = [
     bgImage: "/assets/certifications/atelier-bg-3.png",
   },
   {
-    id: "udemy-python-ds-ml-bootcamp",
-    title: "Python for Data Science and Machine Learning Bootcamp",
-    platform: "Done from Udemy",
-    bgImage: "/assets/certifications/atelier-bg-4.png",
-  },
-  {
     id: "udemy-azure-devops-cicd",
     title: "Azure DevOps Crash Course - Build CI/CD Release Pipelines",
     platform: "Done from Udemy",
@@ -110,12 +86,6 @@ const CERTIFICATIONS: Certification[] = [
     title: "Build and Deploy a Dockerised Django Project",
     platform: "Done from Udemy",
     bgImage: "/assets/generated/art-capabilities.png",
-  },
-  {
-    id: "inventateq-data-science",
-    title: "Data Science Training (6 Months)",
-    platform: "Inventateq Institute of Technology",
-    bgImage: "/assets/generated/bg-atelier.png",
   },
   {
     id: "6benches-fullstack-python",

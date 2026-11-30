@@ -8,9 +8,9 @@ import { ArrowUpRight, Sparkles, Terminal } from "lucide-react";
 
 const ROTATING_LINES = [
   "Designing agentic systems with dynamic tool orchestration",
-  "Shipping GenAI to production at enterprise scale",
-  "Leading 12 full-stack AI engineers from discovery to SLA",
-  "Architecting Azure end-to-end cloud & MLOps pipelines",
+  "Shipping GenAI & RAG applications from scratch to production",
+  "Engineering multi-million-row Azure Databricks data pipelines",
+  "Architecting end-to-end full-stack Python & React/Next.js systems",
 ];
 
 const NAME = "RAJKAMAL B GOWDA";

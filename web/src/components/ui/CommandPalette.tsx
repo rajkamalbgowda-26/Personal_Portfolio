@@ -82,8 +82,8 @@ export function CommandPalette() {
     {
       id: "station-skills",
       category: "Stations",
-      title: "Technical Skills (10 Core Pillars)",
-      detail: "Agentic AI, MCP, RAG, Scraping/AEO, Databricks, NLP & Cloud",
+      title: "Technical Skills (7 Core Pillars)",
+      detail: "Agentic AI & MCP, GenAI & RAG, Databricks Data Eng, Full-Stack & Cloud Architecture",
       icon: <Cpu className="w-4 h-4 text-signal" />,
       action: () => {
         router.push("/#skills");
@@ -105,7 +105,7 @@ export function CommandPalette() {
       id: "station-journey",
       category: "Stations",
       title: "Work Experience",
-      detail: "AI Manager at C5i · Full-Stack & AI Lead at Modefin",
+      detail: "Lead Full-Stack AI Engineer at C5i · Full-Stack AI Developer at Modefin",
       icon: <Layers className="w-4 h-4 text-silver-500" />,
       action: () => {
         router.push("/#journey");
@@ -221,8 +221,8 @@ export function CommandPalette() {
     {
       id: "act-resume",
       category: "Actions",
-      title: "Download ATS Resume (Rajkamal_Resume.pdf)",
-      detail: "Complete 4-page ATS-friendly PDF with 17 projects, 9 awards & 17 certifications",
+      title: "Download Resume (Rajkamal_Resume.pdf)",
+      detail: "3-page ATS-friendly Forward Deployed Engineer PDF Resume with all 17 projects",
       icon: <FileCode className="w-4 h-4 text-signal" />,
       action: () => {
         const link = document.createElement("a");

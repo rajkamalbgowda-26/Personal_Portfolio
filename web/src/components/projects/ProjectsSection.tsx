@@ -494,6 +494,20 @@ export function ProjectsSection() {
   };
 
   useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const projectSlug = params.get("project");
+    if (projectSlug) {
+      const idx = PROJECT_CARDS.findIndex((p) => p.slug === projectSlug);
+      if (idx !== -1) {
+        setCurrentPage(Math.floor(idx / 6));
+        setActiveModalProject(PROJECT_CARDS[idx]);
+        setActiveScreenshotIndex(0);
+      }
+    }
+  }, []);
+
+  useEffect(() => {
     return () => {
       if (audioRef.current) {
         audioRef.current.pause();

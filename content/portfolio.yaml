@@ -5,58 +5,56 @@
 profile:
   name: "Rajkamal B Gowda"
   initials: "RG"
-  title: "AI & ML Manager / AI Application Architect"
-  location: "Bengaluru, India · Thinking Globally"
-  tagline: "Human vision. Machine intelligence. Building agentic products and enterprise automation."
+  title: "Forward Deployed Engineer"
+  location: "Bengaluru, India · Global Delivery"
+  tagline: "Human vision. Deployed intelligence. Building end-to-end GenAI, Multi-Agent, Databricks, and Full-Stack applications."
   bio: >
-    AI & ML leader building agentic products and enterprise automation. I connect AI, cloud,
-    and teams to turn ambitious ideas into useful products. Almost 10 years of experience,
-    approximately USD $90M+ in cumulative business impact, and original published NLP research.
+    Forward Deployed Engineer with 7+ years of experience building end-to-end applications from scratch to production—spanning Generative AI & Multi-Agent systems, Azure Databricks data engineering pipelines, and full-stack Python & React/Next.js platforms.
   philosophy:
     - "Architecture is a business decision written in code."
     - "An AI agent is only as dependable as the determinism of its grounding tools."
     - "Production value happens at the intersection of latency budgets and business SLAs."
   links:
-    linkedin: "https://linkedin.com/in/rajkamalgowda"
-    github: "https://github.com/rajkamalgowda"
+    linkedin: "https://www.linkedin.com/in/rajkamal-b-gowda-751081170/"
+    github: "https://github.com/rajkamalbgowda-26"
     email: "rajkamalgowda.ai@gmail.com"
-    cv_pdf: "/assets/cv.pdf"
+    cv_pdf: "/assets/Rajkamal_Resume.pdf"
 
 metrics:
-  years_experience: 10
-  revenue_impact: "$90M+ delivered"
+  years_experience: 7
+  revenue_impact: "17+ Enterprise Products"
   revenue_impact_usd: 90000000
-  clients_served: 25
-  enterprise_clients: "25+ (Microsoft, LinkedIn, Amazon)"
-  team_size: 50
-  engineers_led: 50
-  projects_delivered: 25
-  models_in_production: 34
+  clients_served: 10
+  enterprise_clients: "10+ (Microsoft, LinkedIn, Lenovo, Amazon, Mars, GSK)"
+  team_size: 12
+  engineers_led: 12
+  projects_delivered: 17
+  models_in_production: 17
   uptime_sla_percent: 99.9
   avg_p99_latency_ms: 180
   tokens_processed_monthly: "180M+"
 
 skills:
-  - group: "AI & Machine Learning"
-    level: 5
-    years: 10
-    tech: ["Agentic AI", "LangGraph", "Semantic Kernel", "Azure OpenAI", "Hybrid RAG", "Fine-Tuning", "NLP", "Computer Vision", "LLM Evaluation"]
-  - group: "Cloud & Engineering"
-    level: 5
-    years: 9
-    tech: ["Azure Cloud", "AWS", "Google Cloud", "FastAPI", "Python", "Kubernetes", "Docker", "Distributed Systems", "Kafka", "PostgreSQL"]
-  - group: "Product & Leadership"
+  - group: "Agentic AI & MCP"
     level: 5
     years: 7
-    tech: ["AI Product Delivery", "Cross-Functional Squad Leadership", "ADRs & Systems Architecture", "Enterprise Governance", "Sprint Operations", "Talent Mentorship"]
-  - group: "Data Engineering & MLOps"
+    tech: ["LangGraph", "LangChain", "Semantic Kernel", "CrewAI", "AutoGen", "OpenAI Agents SDK", "Model Context Protocol (MCP)", "Microsoft Copilot Plugins", "Multi-Agent Orchestration", "Tool Calling", "Human-in-the-Loop (HITL)", "Agentic RAG", "Text-to-SQL (NL2SQL)", "LangSmith"]
+  - group: "Generative AI & RAG"
     level: 5
-    years: 8
-    tech: ["10TB+ Daily Pipelines", "Azure AI Search", "Redis Feature Stores", "Polars", "Vector DBs (pgvector)", "CI/CD & Blue/Green Swaps"]
-  - group: "Frontend & Full-Stack"
-    level: 4
-    years: 6
-    tech: ["Next.js 14 App Router", "TypeScript Strict", "Tailwind CSS", "Interactive WebGL", "Real-time WebSockets & SSE"]
+    years: 7
+    tech: ["Azure OpenAI (GPT-4o)", "Anthropic Claude API", "Google Gemini API", "Hybrid Search (BM25 + Vectors)", "Multimodal RAG", "GraphRAG", "Semantic Chunking", "Cross-Encoder Reranking", "Azure AI Search", "pgvector", "Pinecone", "Qdrant", "ChromaDB", "FAISS", "Pydantic Structured Outputs", "RAGAS"]
+  - group: "Databricks & Data Engineering"
+    level: 5
+    years: 7
+    tech: ["Azure Databricks", "Apache Spark & PySpark", "Delta Lake", "Medallion Architecture", "Unity Catalog", "Delta Live Tables (DLT)", "ETL/ELT Pipelines", "SQL", "ADLS Gen2", "Azure Data Factory", "Apache Airflow", "Apache Kafka", "dbt", "Snowflake", "Polars", "pandas", "Power BI & Tableau"]
+  - group: "Full-Stack Backend & Databases"
+    level: 5
+    years: 7
+    tech: ["Python 3.12", "FastAPI", "Django & DRF", "Flask", "RESTful APIs", "GraphQL", "gRPC", "Microservices", "Backend System Design", "Asyncio", "PostgreSQL", "MySQL", "MongoDB", "Redis", "SQLite", "SQLAlchemy", "Celery", "WebSockets & SSE", "OAuth2 & JWT", "RBAC"]
+  - group: "Full-Stack Frontend & Cloud Architecture"
+    level: 5
+    years: 7
+    tech: ["React 18+", "Next.js 14+ (App Router)", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "Playwright", "Scrapy", "BeautifulSoup4", "Selenium", "AEO", "Microsoft Azure", "Entra ID (Azure AD) SSO", "Docker", "Kubernetes", "Azure DevOps CI/CD", "GitHub Actions", "Terraform"]
 
 projects:
   - slug: "txtsense"
@@ -65,7 +63,7 @@ projects:
     client: "Global Enterprise Clients (Microsoft, LinkedIn, Amazon)"
     cover: "/assets/generated/project-hyperion.png"
     year: 2026
-    role: "AI & ML Manager, squad of 14 engineers"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Enterprise teams spent over 70% of their operational cycles manually reading, parsing, and extracting intelligence from fragmented documents, complex spreadsheets, and customer conversation logs."
     solution: "Designed and delivered TXTSense: an end-to-end agentic AI platform combining multi-source ingestion (documents, structured data, conversations) with intelligent analysis and deterministic workflow orchestration."
     stack: ["FastAPI", "LangGraph", "Azure OpenAI GPT-4o", "Azure AI Search", "PostgreSQL", "Docker", "Kubernetes"]
@@ -94,7 +92,7 @@ projects:
     client: "Executive Decision Support (In Development)"
     cover: "/assets/generated/project-veritas.png"
     year: 2026
-    role: "Product & AI Architecture Lead"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Converting raw analytics data into executive-ready presentation decks took analysts 8 to 12 hours per reporting cycle, causing critical reporting delays."
     solution: "Architected DataToDeck to transform structured and unstructured data into professional, presentation-ready slide decks with coherent executive narratives."
     stack: ["Python", "FastAPI", "LangGraph", "Azure OpenAI GPT-4o", "Office OpenXML", "React", "Polars"]
@@ -123,7 +121,7 @@ projects:
     client: "Fortune 500 Consumer & Tech Enterprises"
     cover: "/assets/generated/project-aegis.png"
     year: 2025
-    role: "Lead AI Architect & Delivery Manager"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Millions of customer support transcripts, survey comments, and app reviews poured in monthly without automated prioritization, causing systemic product issues to persist for quarters."
     solution: "Engineered an enterprise VoC intelligence platform applying hierarchical sentiment state reconciliation and agentic root-cause clustering to turn noise into prioritized action items."
     stack: ["Python", "FastAPI", "Azure AI Search", "BERTopic", "GPT-4o", "PostgreSQL", "Kafka"]
@@ -152,7 +150,7 @@ projects:
     client: "Global Commercial & Consumer Brands"
     cover: "/assets/generated/project-quicksilver.png"
     year: 2024
-    role: "Principal AI Systems Architect"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Traditional text chatbots suffered from high abandon rates (62%) and lacked personal empathy and multi-modal engagement for complex customer onboarding."
     solution: "Built Virtual Persona: an interactive digital avatar platform uniting conversational LLM intelligence, real-time voice streaming, and dynamic personality states for human-like engagement."
     stack: ["FastAPI", "Azure Speech Services", "GPT-4o Realtime API", "WebRTC", "Three.js", "Redis"]
@@ -180,7 +178,7 @@ projects:
     client: "Regulated Enterprise Platforms"
     cover: "/assets/generated/project-kronos.png"
     year: 2024
-    role: "Delivery Manager & Technical Lead"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Enterprise system deployments in regulated environments were plagued by validation delays, compliance bottlenecks, and audit vulnerabilities."
     solution: "Directed cross-functional implementation and validation for SFI / S360, establishing quality-by-design standards, automated compliance harnesses, and zero-defect delivery."
     stack: ["Azure Cloud", "Docker", "Python", "FastAPI", "Compliance Test Suites", "PostgreSQL"]
@@ -208,7 +206,7 @@ projects:
     client: "Tier-1 International Retail Banks (Modefin)"
     cover: "/assets/generated/art-architecture.png"
     year: 2022
-    role: "Lead Full-Stack & Conversational AI Engineer"
+    role: "Full-Stack AI Developer (Modefin)"
     problem: "Manual customer onboarding in retail banking required up to 5 business days for physical document checks, causing over 45% drop-off rates across emerging markets."
     solution: "Architected a real-time Video KYC (vKYC) platform incorporating facial biometric matching, liveness detection, document OCR extraction, and core banking API integrations."
     stack: ["FastAPI", "Python", "WebSockets", "OpenCV", "Tesseract OCR", "PostgreSQL", "Redis", "Docker"]
@@ -233,7 +231,7 @@ projects:
     client: "Global CPG Enterprises (Mars, Colgate, L'Oréal)"
     cover: "/assets/generated/art-capabilities.png"
     year: 2024
-    role: "AI Manager & Generative AI Practice Lead"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Qualitative concept testing with real consumer focus groups cost over $120,000 per cycle and required 6 to 8 weeks, severely slowing agile consumer product innovation."
     solution: "Developed multi-agent synthetic persona simulation engine using GPT-4o grounded in historical consumer research, demographic profiles, and taste metrics to simulate diverse focus groups in real time."
     stack: ["Python", "LangGraph", "Azure OpenAI GPT-4o", "Polars", "FastAPI", "React", "pgvector"]
@@ -258,7 +256,7 @@ projects:
     client: "Fortune 500 Enterprise Legal & Operations"
     cover: "/assets/generated/art-agentic.png"
     year: 2025
-    role: "Principal AI Application Architect"
+    role: "Lead Full-Stack AI Engineer (C5i)"
     problem: "Corporate legal teams faced severe backlogs reviewing 50+ page MSAs, SOWs, and vendor agreements, taking weeks to identify indemnification liabilities and compliance breaches."
     solution: "Engineered high-concurrency hybrid vector retrieval and clause risk analysis copilot with citation-grounded verification, deterministic confidence gating, and automated redlining suggestions."
     stack: ["FastAPI", "Azure OpenAI GPT-4o", "Azure AI Search", "LangChain", "PostgreSQL", "Docker"]
@@ -341,16 +339,16 @@ industries:
 
 timeline:
   - year: "AUG 2022 - PRESENT"
-    title: "AI Manager"
+    title: "Lead Full-Stack AI Engineer"
     company: "C5i (Course5 Intelligence) · Bengaluru"
     logo: "/assets/logos/c5i-logo.svg"
-    detail: "Directing cross-functional AI squads to architect and deploy cloud-native Generative AI and agentic platforms for Fortune 500 enterprises (Microsoft, Mars, Colgate, L'Oréal). Spearheading flagship platforms including TXTSense and Synthetic Virtual Personas with >90% reduction in manual analysis turnaround, leading 50+ engineers."
-    impact: "Fortune 500 Clients · $90M+ Business Impact · TXTSense & Virtual Personas · 50+ Engineers Led"
+    detail: "Directing cross-functional AI squads to architect and deploy cloud-native Generative AI and agentic platforms for Fortune 500 enterprises (Microsoft, Mars, Colgate, L'Oréal). Spearheading flagship platforms including TXTSense and Synthetic Virtual Personas with >90% reduction in manual analysis turnaround."
+    impact: "Fortune 500 Clients · 15+ Enterprise AI Products · Agentic AI, Databricks & Full-Stack · 12+ Engineers Led"
   - year: "MAR 2020 - AUG 2022"
-    title: "Fullstack Development + AI"
+    title: "Full-Stack AI Developer"
     company: "Modefin · Bengaluru"
     logo: "/assets/logos/modefin-logo.svg"
-    detail: "Architected and deployed full-stack digital banking solutions and conversational AI engines. Built intelligent banking chatbots utilizing FastAPI, WebSockets, Rasa, and Dialogflow. Engineered digital KYC onboarding with OCR, face match, and video verification, cutting account turnaround to <15 mins."
+    detail: "Architected and deployed full-stack digital banking solutions and conversational AI engines. Built intelligent banking chatbots utilizing FastAPI, WebSockets, Rasa, and Dialogflow. Engineered digital KYC onboarding with OCR and video verification, cutting account turnaround to <5 mins."
     impact: "Conversational AI Chatbots · Digital KYC & Video Verification · Core Banking APIs · Django & FastAPI"
 
 team:

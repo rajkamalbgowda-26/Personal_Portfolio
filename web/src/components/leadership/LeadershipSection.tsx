@@ -30,7 +30,7 @@ const LEADERSHIP_PILLARS: LeadershipPillar[] = [
     category: "POD DIRECTION & MENTORSHIP",
     title: "Cross-Functional Pod Direction",
     summary:
-      "I direct multi-disciplinary delivery pods (AI/ML, Data, Cloud & Full-Stack) from discovery through production deployment. I run active code reviews, unblock team members daily, and empower engineers to take full ownership of core subsystems.",
+      "I direct multi-disciplinary delivery pods (GenAI, Data Engineering, Cloud & Full-Stack) from discovery through production deployment. I run active code reviews, unblock team members daily, and empower engineers to take full ownership of core subsystems.",
     icon: Users,
     accentColor: "text-indigo-600",
     iconBg: "bg-indigo-50 border-indigo-100",
@@ -153,14 +153,14 @@ export function LeadershipSection() {
                 <div className="space-y-1">
                   <div className="flex items-center gap-2 font-mono text-[10.5px] tracking-widest uppercase text-cyan-400 font-bold">
                     <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
-                    <span>PRACTICE LEAD · AI &amp; ML ARCHITECTURE</span>
+                    <span>FORWARD DEPLOYED ENGINEER · END-TO-END ARCHITECTURE</span>
                   </div>
                   <h3 className="font-display font-bold text-base sm:text-lg text-white">
                     Rajkamal B Gowda
                   </h3>
                   <p className="font-mono text-xs text-slate-300 flex items-center gap-1.5">
                     <Building2 className="w-3.5 h-3.5 text-cyan-400" />
-                    <span>Forward Deployed AI Architect &amp; Squad Lead</span>
+                    <span>Forward Deployed Engineer · GenAI, Databricks &amp; Full-Stack</span>
                   </p>
                 </div>
               </div>

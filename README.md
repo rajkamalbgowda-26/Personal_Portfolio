@@ -7,9 +7,9 @@
 
 ## About
 
-Personal portfolio website of **Rajkamal B Gowda** — **AI Manager & Practice Lead | Forward Deployed AI & Multi-Agent Architect | Full-Stack Python & Azure Engineer** based in Bengaluru, India.
+Personal portfolio website of **Rajkamal B Gowda** — **Forward Deployed Engineer (GenAI & Multi-Agent Systems · Azure Databricks Data Engineering · Full-Stack Application Architecture)** based in Bengaluru, India.
 
-With **7+ years of hands-on experience**, I have architected and delivered **17+ production Generative AI, Multi-Agent, RAG, Data Engineering, Web Scraping/AEO, and Full-Stack products** for **10+ global enterprise clients** (including *Microsoft, LinkedIn, Lenovo, Amazon, Mars, GSK, BMS-Heme, Amgen, Organon, and Dubai Islamic Bank*) and led cross-functional squads of **12+ engineers**.
+With **7+ years of hands-on experience**, I architect and build end-to-end applications from scratch to production across **17+ Generative AI, Multi-Agent, RAG, Azure Databricks Data Engineering, Web Scraping/AEO, and Full-Stack products** for **10+ global enterprise clients** (including *Microsoft, LinkedIn, Lenovo, Amazon, Mars, GSK, BMS-Heme, Amgen, Organon, and Dubai Islamic Bank*).
 
 ---
 
@@ -17,9 +17,9 @@ With **7+ years of hands-on experience**, I have architected and delivered **17+
 
 1. **Home (Hero)** — Executive summary, key career metrics, quick navigation, and direct resume download.
 2. **About Me** — Engineering philosophy, core focus areas, and production delivery approach.
-3. **Technical Skills** — 155+ production skills organized across 10 core engineering pillars (Agentic AI & MCP, Generative AI & RAG, Web Scraping & AEO, Azure Databricks & Data Engineering, NLP & Computer Vision, Python Backend, React/Next.js Frontend, Azure Cloud & DevOps).
+3. **Technical Skills** — Production skills organized across 7 core engineering pillars (Agentic AI & MCP, Generative AI & RAG, Azure Databricks & Data Engineering, Full-Stack Python Backend, Full-Stack React/Next.js Frontend, Web Scraping & AEO, End-to-End Application & Cloud Architecture).
 4. **Education** — *M.S. in Artificial Intelligence & Machine Learning* (Scaler Neoversity) and *B.E. in Electronics & Communication Engineering* (Rajeev Institute of Technology, VTU).
-5. **Work Experience** — Career progression across **C5i (Course5 Intelligence)** (*AI Manager & Practice Lead*, Aug 2022 – Present) and **Modefin** (*Full-Stack Python Engineer & AI Lead*, Mar 2020 – Aug 2022).
+5. **Work Experience** — Career progression across **C5i (Course5 Intelligence)** (*Lead Full-Stack AI Engineer*, Aug 2022 – Present) and **Modefin** (*Full-Stack AI Developer*, Mar 2020 – Aug 2022).
 6. **Projects (17 Enterprise Case Studies)** — Detailed problem statements, system architecture, tech stacks, and business impact across 15 enterprise AI products delivered at C5i and 2 FinTech/AI products delivered at Modefin.
 7. **Awards & Recognition (9 Corporate Honors)** — 6 corporate awards received at C5i and 3 engineering & hackathon awards received at Modefin.
 8. **Certifications, Courses & Training (17 Total)** — 2 six-month classroom institute trainings (*Inventateq* & *6Benches*) and 15 technical certifications from *Udemy*.
